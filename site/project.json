@@ -1,0 +1,8 @@
+{
+  "repo": "sairohitp/quote-generator",
+  "branch": "master",
+  "title": "Quote Generator",
+  "description": "React app that shows quotes in sequential or random mode, one click at a time.",
+  "accent": "#2b8a3e",
+  "app": "https://sairohitp.github.io/quote-generator/"
+}
